@@ -1,0 +1,9 @@
+scikit-learn==1.2.2
+fastapi
+uvicorn[standard]
+pydantic
+pyyaml==6.0
+joblib==1.2.0
+pythainlp==4.0.1
+beautifulsoup4==4.12.2
+numpy==1.24.3

@@ -1,0 +1,10 @@
+path:
+  models_path: "/home/ai-model/category/models/subcat"
+  models_category_name_path: "/home/ai-model/category/models/category"
+  word_list_path: "/home/ai-model/category/word_list/90k.txt"
+
+word_break_engine: "newmm"
+
+api:
+  host: "0.0.0.0"
+  port: 8000
